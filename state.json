@@ -3,7 +3,7 @@
   "15 min": false,
   "5 min": false,
   "H1": false,
-  "H4": true
+  "H4": false
  },
  "SOL": {
   "15 min": false,
@@ -20,29 +20,29 @@
  "ZEC": {
   "15 min": false,
   "5 min": false,
-  "H1": true,
+  "H1": false,
   "H4": false
  },
  "_menu": true,
  "_offset": 644754980,
  "_page_scores": {
-  "BTC|15 min": 46,
-  "BTC|5 min": 40,
-  "BTC|H1": 71,
-  "BTC|H4": 97,
-  "SOL|15 min": 46,
-  "SOL|5 min": 50,
-  "SOL|H1": 80,
-  "SOL|H4": 56,
-  "TAO|15 min": 46,
-  "TAO|5 min": 54,
-  "TAO|H1": 46,
-  "TAO|H4": 54,
-  "ZEC|15 min": 64,
-  "ZEC|5 min": 47,
-  "ZEC|H1": 74,
+  "BTC|15 min": 40,
+  "BTC|5 min": 11,
+  "BTC|H1": 57,
+  "BTC|H4": 80,
+  "SOL|15 min": 29,
+  "SOL|5 min": 56,
+  "SOL|H1": 57,
+  "SOL|H4": 64,
+  "TAO|15 min": 54,
+  "TAO|5 min": 72,
+  "TAO|H1": 51,
+  "TAO|H4": 29,
+  "ZEC|15 min": 46,
+  "ZEC|5 min": 46,
+  "ZEC|H1": 83,
   "ZEC|H4": 35
  },
- "_page_ts": 1798842398,
- "_sig": "{\"BTC\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": true}, \"SOL\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}, \"TAO\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}, \"ZEC\": {\"15 min\": false, \"5 min\": false, \"H1\": true, \"H4\": false}}"
+ "_page_ts": 1798858361,
+ "_sig": "{\"BTC\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}, \"SOL\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}, \"TAO\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}, \"ZEC\": {\"15 min\": false, \"5 min\": false, \"H1\": false, \"H4\": false}}"
 }
